@@ -19,6 +19,5 @@
 
 🧑🏼‍💻 Budding Embedded Systems Designer
 🌉 Residing in Lagos, Nigeria    
-🏎  Code in C, C++, Python  
 💡 Favorite topics include PCB Design, UI Design, and Ultra Wide Band (UWB)
 
